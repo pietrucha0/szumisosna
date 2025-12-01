@@ -1,0 +1,258 @@
+.main{
+    height: 100vh;
+    background-image: url(assets/1.jpeg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #F2F2F2;
+    font-family: "Manuale", serif;
+    font-style: normal;
+    height: calc(100vh - 60px);
+}
+
+.window {
+    display: flex;
+    align-items: flex-end;
+    box-shadow: #000000;
+}
+
+.window > img{
+    border-top-left-radius: 180px;
+    border-top-right-radius: 180px;
+    width: 45vh;
+}
+
+.content {
+    max-width: 40vw;
+    margin-left: 5em;
+}
+
+.main > .content > h1 {
+    font-weight: bold;
+    font-size: 6em;
+    line-height: 1.1;
+    text-shadow: 2px 2px 4px rgb(61, 61, 61);
+}
+
+.main > .content > p {
+    width: 100%;
+    word-wrap: break-word;
+    font-size: 1.7em;
+    margin-bottom: 2em;
+    margin-top: 1em;
+    text-shadow: 2px 2px 4px rgb(94, 94, 94);
+}
+
+.booknow {
+    background-color: #F2F2F2;
+    color: var(--brązowy);
+    padding: 20px 40px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 1em;
+    margin-top: 10px;
+    -webkit-box-shadow: 7px 7px 32px -10px rgba(68, 68, 68, 1);
+    -moz-box-shadow: 7px 7px 32px -10px rgba(68, 68, 68, 1);
+    box-shadow: 7px 7px 32px -10px rgba(68, 68, 68, 1);
+    transition: 0.3s;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.booknow:hover{
+    background-color: var(--hover);
+}
+
+.booknow:active{
+    background-color: var(--active);
+}
+
+@media (max-width: 481px) {
+    body { 
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+
+    header > a {
+        font-size: 1.1em;
+        justify-content: center;
+        align-items: center;
+    }
+
+    header > a > img {
+        width: 5em;
+        justify-content: center;
+    }
+       
+}
+
+
+
+@media (max-width: 1024px) {
+    body{ 
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .main {
+        flex-direction: column;
+        text-align: center;
+        justify-content: flex-start;
+        padding-top: 2em;
+        background-position: center;
+        flex-grow: 1;
+    }
+
+    .window {
+        visibility: hidden;
+        visibility: hidden;
+        height: 0;
+        margin: 0; 
+        padding: 0; 
+    }
+
+    .window > img {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .content {
+        max-width: 100%;
+        margin-left: 0;
+        flex-grow: 1;
+        justify-content: center;
+    }
+
+    .main > .content > h1 {
+        font-size: 4em;
+        margin-top: 12vh;
+    }
+
+    .main > .content > p {
+        font-size: 2em;
+        margin-top: 2em;
+    }
+
+    .booknow {
+        padding: 20px 30px;
+        font-size: 0.9em;
+        margin-top: 2em;
+    }
+
+    header > a {
+    font-size: 1.1em;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1em;
+    }
+
+
+    header > a > img{
+        width: 5em;
+        justify-content: center;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    body { 
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .main {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        justify-content: flex-start;
+        padding-top: 2em;
+        background-position: center;
+        flex-grow: 1; 
+    }
+
+    .window {
+        visibility: hidden;
+        height: 0;
+        margin: 0; 
+        padding: 0; 
+    }
+
+    .content {
+        max-width: 100%;
+        margin-left: 0;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .main > .content > h1 {
+        font-size: 4em;
+    }
+
+    .main > .content > p {
+        font-size: 2em;
+    }
+
+    .booknow {
+        padding: 20px 30px;
+        font-size: 0.9em;
+    }
+
+    header > a {
+        font-size: 1.3em;
+        justify-content: center;
+        align-items: center;
+    }
+
+    header > a > img {
+        width: 6em;
+        justify-content: center;
+    }   
+
+    header {
+        height: 50px; 
+        font-size: 0.8em; 
+        /* padding: 10px;  */
+        gap: 2em;
+      }
+}
+
+@media (max-width: 480px) {
+    .main {
+        padding: 0.5em;
+    }
+
+    .window > img {
+        width: 100%;
+    }
+
+    .content {
+        padding: 0.5em;
+    }
+
+    .main > .content > h1 {
+        font-size: 2.5em;
+    }
+
+    .main > .content > p {
+        font-size: 1em;
+    }
+
+    .booknow {
+        padding: 10px 15px;
+        font-size: 0.7em;
+    }
+}

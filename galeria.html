@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="galeria.css">
+    <link rel="stylesheet" href="kolory.css">
+</head>
+<body>
+    <header>
+        <a href="galeria.html">galeria</a>
+        <a href="index.html">
+            <img src="assets/logo.svg" alt="img">
+        </a>
+        <a href="kontakt.html">kontakt</a>
+    </header>
+    <section class="galeria">
+        <div class="blokzdjęć">
+            <div class="image0"><img src="assets/image0.jpeg" alt=""></div>
+            <div class="image1"><img src="assets/image1.jpeg" alt=""></div>
+            <div class="image2"><img src="assets/image2.jpeg" alt=""></div>
+            <div class="image3"><img src="assets/image3.jpeg" alt=""></div>
+            <div class="image4"><img src="assets/image4.jpeg" alt=""></div>
+            <div class="image5"><img src="assets/image5.jpeg" alt=""></div>
+            <div class="image6"><img src="assets/image6.jpeg" alt=""></div>
+            <div class="image7"><img src="assets/image7.jpeg" alt=""></div>
+            <div class="image8"><img src="assets/image8.jpeg" alt=""></div>
+            <div class="image9"><img src="assets/image9.jpeg" alt=""></div>
+            <div class="image10"><img src="assets/image10.jpeg" alt=""></div>
+            <div class="image12"><img src="assets/image12.jpeg" alt=""></div>
+            <div class="image13"><img src="assets/image13.jpeg" alt=""></div>
+            <div class="image14"><img src="assets/image14.jpeg" alt=""></div>
+            <div class="image15"><img src="assets/image15.jpeg" alt=""></div>
+            <div class="image16"><img src="assets/image16.jpeg" alt=""></div>
+            <div class="image17"><img src="assets/image17.jpeg" alt=""></div>
+            <div class="image18"><img src="assets/image18.jpeg" alt=""></div>
+            <div class="image19"><img src="assets/image19.jpeg" alt=""></div>
+            <div class="image20"><img src="assets/image20.jpeg" alt=""></div>
+            <div class="image21"><img src="assets/image21.JPG" alt=""></div>
+            <div class="image22"><img src="assets/image22.JPG" alt=""></div>
+        </div>
+        <div id="myModal" class="modal">
+            <span class="close">&times;</span>
+            <div class="modal-content">
+                <img class="modal-image" src="" alt="Modal Image">
+            </div>
+        </div>
+        <script>
+            var modal = document.getElementById('myModal');
+            var modalImg = document.querySelector('.modal-image');
+    
+            var images = document.querySelectorAll('.blokzdjęć img');
+    
+            images.forEach(function(image) {
+                image.addEventListener('click', function() {
+                    modal.style.display = 'flex';
+                    modalImg.src = this.src;
+                });
+            });
+    
+            var span = document.querySelector('.close');
+
+            span.onclick = function() {
+                modal.style.display = 'none';
+            }
+            window.onclick = function(event) {
+                if (event.target == modal) {
+                    modal.style.display = 'none';
+                }
+            }
+        </script>
+    </section>
+</body>
+</html>
